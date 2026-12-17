@@ -6,7 +6,7 @@ function OnClick() {
     <div>
         <button onClick={()=>setOpenCart(!openCart)}>Click Change</button>
         {openCart ?
-         (<h1 style={{
+        (<h1 style={{
             backgroundColor:"blue",
             width:700,
             height:300
@@ -17,8 +17,8 @@ function OnClick() {
             backgroundColor:"pink",
             width:700,
             height:300
-         }}>HEllo BOld</h1>
-         )}
+        }}>HEllo BOld</h1>
+        )}
     </div>
   )
 }
