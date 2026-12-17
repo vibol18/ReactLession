@@ -1,7 +1,6 @@
 function HandleClick() {
     const handleClick = ()=>{
         console.log("Hello visal kal chob nik ke");
-        
     }
   return (
     <div>
